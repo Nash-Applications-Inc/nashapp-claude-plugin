@@ -2,6 +2,9 @@
 
 All notable changes to the NashApp Claude plugin are documented here.
 
+## 1.0.5 — 2026-12-11
+- Cleaned plugin documentation and skills to meet directory formatting rules and added the repository link to the manifest.
+
 ## 1.0.4 — 2026-12-11
 - Updated display name to NashApp Negotiator and removed icon path references from documentation.
 
@@ -13,8 +16,8 @@ All notable changes to the NashApp Claude plugin are documented here.
 
 ## 1.0.1 — 2026-12-10
 - Standardized legal publisher name to Nash Applications Incorporated across manifests, documentation, and licence.
-- Added explicit directory-operator hosting and distribution grant in `LICENSE`.
-- Added `CHANGELOG.md`.
+- Added explicit directory-operator hosting and distribution grant in the licence.
+- Added release changelog.
 
 ## 1.0.0 — 2026-12-06
-- Initial release with nine negotiation skills (seven standalone, two connected) and the NashApp remote MCP connector (`https://nashapp.ai/api/mcp`) using OAuth 2.1 + PKCE + Dynamic Client Registration.
+- Initial release with nine negotiation skills (seven standalone, two connected) and the NashApp remote MCP connector using OAuth 2.1 + PKCE + Dynamic Client Registration.

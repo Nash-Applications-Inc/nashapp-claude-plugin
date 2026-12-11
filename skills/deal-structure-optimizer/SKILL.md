@@ -29,7 +29,7 @@ Explicit user instructions take priority over this skill. Only use mechanisms th
    - Relationship and scope → exclusivity, volume commitments, term length, renewal options, most-favoured terms.
 3. **Build packages.** Create two to four packages that are roughly equal in value to the user (iso-value) but differ in mix, so the other side can choose. Stay within every absolute constraint; use compensable terms to trade.
 4. **Value each package.** Show the user's expected value: present value of cash, probability-weighted contingent amounts (state the probabilities as assumptions), and risk retained. Keep numbers simple and transparent.
-5. **Stress-test.** For each package, list what happens in a downside case, who carries that risk, and how it can be gamed (e.g. earn-out manipulation) with a safeguard for each.
+5. **Stress-test.** For each package, list what happens in a downside case, who carries that risk, and how it can be gamed (for example, earn-out manipulation) with a safeguard for each.
 6. **Recommend.** Rank by fit with the user's priorities and likely acceptability to the other side (labelled as an estimate).
 
 ## Output format

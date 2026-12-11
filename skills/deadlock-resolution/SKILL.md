@@ -23,7 +23,7 @@ Explicit user instructions take priority over this skill. Do not assume the othe
 1. **Diagnose.** Identify the most likely cause(s):
    - **No apparent ZOPA**: reservation points don't overlap on the disputed term.
    - **Positional lock**: both argue positions, not interests.
-   - **Commitment trap**: someone publicly committed (e.g. "final offer") and needs a face-saving path.
+   - **Commitment trap**: someone publicly committed (for example, "final offer") and needs a face-saving path.
    - **Information asymmetry**: each side doubts the other's claims.
    - **Valuation or risk disagreement**: different forecasts of the future.
    - **Authority or process**: the negotiator can't say yes; wrong people in the room.

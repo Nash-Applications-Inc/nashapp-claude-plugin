@@ -1,6 +1,6 @@
 ---
 name: private-negotiation-advisor
-description: Act as the user's private advisor inside their NashApp negotiations. Use when the user mentions NashApp, a Nash, or one of their NashApp negotiations and wants to see where things stand, review proposals against their private position, update that position, score packages for the Nash Engine, draft or send counterproposals, or accept, reject or request changes. Also the getting-started workflow after installing NashApp. Every action that the other party would see or that commits the user is queued for the user's approval in NashApp. Requires the NashApp connector.
+description: Act as the user's private advisor inside their NashApp negotiations. Use when the user mentions NashApp, a Nash, or one of their NashApp negotiations and wants to see where things stand, review proposals against their private position, update that position, score packages for the Nash Engine, draft or send counterproposals, or accept, reject or request changes. Also the getting-started workflow after adding NashApp. Every action that the other party would see or that commits the user is queued for the user's approval in NashApp. Requires the NashApp connector.
 ---
 
 # Private Negotiation Advisor
@@ -12,7 +12,7 @@ Explicit user instructions take priority over this skill, except the safety rule
    - If the tool is unavailable or returns 401, tell the user to connect NashApp in their AI app's connector settings and sign in. Stop.
    - If the list is empty, explain that this connection can only see the negotiations chosen when connecting, offer to start one (Start a Nash skill), and mention that they can reconnect to add existing negotiations.
 2. Summarize each negotiation in one line: title, deal type, status.
-3. Offer three things the user can do next, e.g. review the proposals, update their private position, or prepare a counterproposal.
+3. Offer three things the user can do next, for example, review the proposals, update their private position, or prepare a counterproposal.
 
 ## Tools and what they do
 Pass `negotiationId` (from `list_my_negotiations`) when the connection covers several negotiations.

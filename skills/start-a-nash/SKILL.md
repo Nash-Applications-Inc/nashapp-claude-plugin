@@ -19,7 +19,7 @@ A NashApp negotiation room. Each party privately gives NashApp its goals, limits
 
 ## Steps
 1. **Collect the details.** Ask only for what is missing, in one short message:
-   - **Title** (3–200 characters), e.g. "Supply agreement — Acme / Northwind".
+   - **Title** (3–200 characters), for example, "Supply agreement — Acme / Northwind".
    - **Deal type**: one of the values listed in the `start_new_negotiation` tool schema. Choose the closest; use `other` if none fits.
    - **The user's role**: must be one of the roles allowed for that deal type (the tool returns the allowed list if the role is wrong).
    - **Invitees**: email and role for each other party; optional name and company. The user cannot invite themselves.
@@ -46,6 +46,6 @@ A NashApp negotiation room. Each party privately gives NashApp its goals, limits
 3. After the tool call: the review link and the three-point hand-over above.
 
 ## Example prompts
-- "Start a NashApp negotiation to license our design software to Northwind; invite buyer@example.com as the Buyer. I'm the Seller."
+- "Start a NashApp negotiation to license our design software to Northwind; invite the other party's email address as the Buyer. I'm the Seller."
 - "Set up a Nash for our joint venture with Delta Corp. I'm JV Partner A, they're JV Partner B. Open at a 50/50 split; privately I'd accept 40/60 if they fund the first year."
 - "Open a NashApp room for the salary negotiation with my new employer. I'm the Candidate."

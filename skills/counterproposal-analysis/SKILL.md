@@ -17,7 +17,7 @@ Explicit user instructions take priority over this skill. Do not invent terms th
 1. The counterproposal (pasted text, summary or terms).
 2. The previous offer it responds to, if any.
 3. The user's priorities, reservation point (worst acceptable value) per key term, and BATNA.
-4. Which constraints are **absolute** (never cross, e.g. regulatory limits, board mandates) and which are **compensable** (can be offset by gains on other terms).
+4. Which constraints are **absolute** (never cross, for example, regulatory limits, board mandates) and which are **compensable** (can be offset by gains on other terms).
 
 If 3 or 4 is missing, ask briefly; if the user prefers not to say, proceed and mark conclusions as provisional.
 

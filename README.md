@@ -1,6 +1,6 @@
 # NashApp for Claude
 
-Published by **Nash Applications Incorporated** · https://nashapp.ai · info@nashapp.ai
+Published by **Nash Applications Incorporated** · [nashapp.ai](https://nashapp.ai) · info@nashapp.ai
 
 NashApp helps you negotiate business deals in any industry. This plugin gives Claude nine negotiation skills and the NashApp connector. Seven skills work in any conversation without a NashApp account. Two skills use the NashApp connector to work inside your own confidential NashApp negotiations.
 
@@ -23,7 +23,7 @@ Use the NashApp connector:
 
 ## Use it
 
-1. Install the plugin. The analysis skills are available immediately. Try: "Buyer offers $8M, I want $11M for my company. Suggest structures."
+1. Add NashApp Negotiator from Claude's plugin directory. The analysis skills are available immediately. Try: "Buyer offers $8M, I want $11M for my company. Suggest structures."
 2. To use your NashApp negotiations, open the plugin's page, connect **NashApp** under Connectors, sign in to NashApp, and choose which negotiations Claude may access and what it may do.
 3. Ask: "What's happening in my NashApp negotiations?"
 
@@ -36,19 +36,19 @@ Use the NashApp connector:
 
 ## What this plugin runs and sends
 
-- The plugin contains only Markdown skills and one remote MCP server reference. It runs no scripts, hooks or local programs, and it installs no packages.
+- The plugin contains only Markdown skills and one remote MCP server reference. It runs no scripts, hooks, or local programs, and adds no packages.
 - The skills send nothing anywhere by themselves.
-- When you connect NashApp, Claude calls the NashApp MCP server at `https://nashapp.ai/api/mcp` over HTTPS, authenticated with OAuth 2.1 (PKCE, Dynamic Client Registration). It sends only the tool requests needed for your request, for example a negotiation id, a private position update, a package score or the terms of a draft. NashApp does not request or store your Claude conversation history.
+- When you connect NashApp, Claude calls the [NashApp MCP server](https://nashapp.ai/api/mcp) over HTTPS, authenticated with OAuth 2.1 (PKCE, Dynamic Client Registration). It sends only the tool requests needed for your request, for example a negotiation id, a private position update, a package score or the terms of a draft. NashApp does not request or store your Claude conversation history.
 - No other destinations are contacted. The plugin contains no credentials.
 
 ## Requirements and limits
 
-- The analysis skills need no account. The connector needs a NashApp account (free at https://nashapp.ai). Negotiation rooms beyond your allowance are purchased only inside NashApp.
+- The analysis skills need no account. The connector needs a NashApp account (free at [nashapp.ai](https://nashapp.ai)). Negotiation rooms beyond your allowance are purchased only inside NashApp.
 - Outputs are advisory and are not legal, financial or investment advice.
 
 ## Links
 
-- Setup guide: https://nashapp.ai/connect-ai/guide
-- Privacy policy: https://nashapp.ai/privacy
-- Terms: https://nashapp.ai/terms
-- Support: https://nashapp.ai/contact or info@nashapp.ai
+- [Setup guide](https://nashapp.ai/connect-ai/guide)
+- [Privacy policy](https://nashapp.ai/privacy)
+- [Terms](https://nashapp.ai/terms)
+- [Support](https://nashapp.ai/contact) or info@nashapp.ai

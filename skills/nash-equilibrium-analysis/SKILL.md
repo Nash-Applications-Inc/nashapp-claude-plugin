@@ -31,7 +31,7 @@ Never write "proven", "the equilibrium is" or "optimal" for a Conditional or Est
 ### 1. Frame the game
 Ask for or extract:
 - Players (who decides).
-- Each player's options (strategies), e.g. "accept", "counter at X", "walk away".
+- Each player's options (strategies), for example, "accept", "counter at X", "walk away".
 - Sequence: simultaneous or sequential; one-shot or repeated.
 - Outcomes and payoffs: money, or utility on a 0–1 or 0–100 scale.
 - Each player's **BATNA** (best alternative if no deal), which is the disagreement point.
@@ -50,7 +50,7 @@ If two or more of these are missing, ask up to three focused questions before an
 - Flag multiple equilibria, no pure equilibrium, or Pareto-inferior equilibria (like a prisoner's dilemma) and explain what they mean commercially.
 
 ### 4. Test sensitivity
-For each assumed input, show how the result moves if it changes by a plausible amount (e.g. "if their BATNA is 10% better, the bargaining split moves from 50/50 to 56/44"). If the conclusion flips, downgrade the label to Estimated.
+For each assumed input, show how the result moves if it changes by a plausible amount (for example, "if their BATNA is 10% better, the bargaining split moves from 50/50 to 56/44"). If the conclusion flips, downgrade the label to Estimated.
 
 ### 5. Translate to action
 Give the user two or three concrete moves: what to offer, what to hold, and which information would most change the analysis.
