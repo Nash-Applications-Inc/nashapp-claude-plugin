@@ -40,7 +40,7 @@ Use the NashApp connector:
 
 ## What this plugin runs and sends
 
-- The plugin contains only Markdown skills and one remote MCP server reference. It runs no scripts, hooks, or local programs, and adds no packages.
+- The plugin contains only Markdown skills and one remote MCP server reference. It runs no local programs or background code.
 - The skills send nothing anywhere by themselves.
 - When you connect NashApp, Claude calls the [NashApp MCP server](https://nashapp.ai/api/mcp) over HTTPS, authenticated with OAuth 2.1 (PKCE, Dynamic Client Registration). It sends only the tool requests needed for your request, for example a negotiation id, a private position update, a package score or the terms of a draft. NashApp does not request or store your Claude conversation history.
 - No other destinations are contacted. The plugin contains no credentials.
@@ -52,7 +52,7 @@ Use the NashApp connector:
 
 ## Links
 
-- [Setup guide](https://nashapp.ai/connect-ai/guide)
+- [User guide](https://nashapp.ai/connect-ai/guide)
 - [Privacy policy](https://nashapp.ai/privacy)
 - [Terms](https://nashapp.ai/terms)
 - [Support](https://nashapp.ai/contact) or info@nashapp.ai
