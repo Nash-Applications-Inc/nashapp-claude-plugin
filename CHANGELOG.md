@@ -2,8 +2,11 @@
 
 All notable changes to the NashApp Claude plugin are documented here.
 
+## 1.0.4 — 2026-12-11
+- Updated display name to NashApp Negotiator and removed icon path references from documentation.
+
 ## 1.0.3 — 2026-12-11
-- Renamed plugin to `nashapp-negotiator`; icon moved to `.claude-plugin/icon.png`; manifest cleanup.
+- Plugin renamed; listing icon moved; manifest cleanup.
 
 ## 1.0.2 — 2026-12-10
 - Reworded the Nash Equilibrium Analysis description so it describes the skill's design rather than guaranteeing model behaviour.
