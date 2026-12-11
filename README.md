@@ -2,7 +2,7 @@
 
 Published by **Nash Applications Incorporated** · https://nashapp.ai · info@nashapp.ai
 
-![NashApp](assets/logo.png)
+![NashApp](.claude-plugin/icon.png)
 
 NashApp helps you negotiate business deals in any industry. This plugin gives Claude nine negotiation skills and the NashApp connector. Seven skills work in any conversation without a NashApp account. Two skills use the NashApp connector to work inside your own confidential NashApp negotiations.
 
