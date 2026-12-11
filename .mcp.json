@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nashapp": {
+      "type": "http",
+      "url": "https://nashapp.ai/api/mcp"
+    }
+  }
+}

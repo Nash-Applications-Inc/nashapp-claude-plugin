@@ -1,0 +1,28 @@
+{
+  "name": "nashapp",
+  "displayName": "NashApp",
+  "version": "1.0.2",
+  "description": "Negotiation analysis skills (Nash equilibrium, counterproposals, strategy, deal structuring, proposal comparison, deadlocks, risk) that work on their own, plus the NashApp connector for confidential negotiations: review proposals against your private position, draft counterproposals and prepare new negotiations. Anything shared or binding waits for your approval in NashApp.",
+  "author": {
+    "name": "Nash Applications Incorporated",
+    "email": "info@nashapp.ai",
+    "url": "https://nashapp.ai"
+  },
+  "homepage": "https://nashapp.ai/connect-ai/guide",
+  "keywords": [
+    "negotiation",
+    "deals",
+    "game-theory",
+    "nash-equilibrium",
+    "batna",
+    "counterproposal",
+    "deal-structuring",
+    "proposals",
+    "business"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://nashapp.ai/connect-ai/guide",
+  "supportUrl": "https://nashapp.ai/contact",
+  "privacyPolicyUrl": "https://nashapp.ai/privacy",
+  "termsOfServiceUrl": "https://nashapp.ai/terms"
+}
