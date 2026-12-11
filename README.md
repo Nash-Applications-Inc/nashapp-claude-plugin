@@ -4,6 +4,10 @@ Published by **Nash Applications Incorporated** · [nashapp.ai](https://nashapp.
 
 NashApp helps you negotiate business deals in any industry. This plugin gives Claude nine negotiation skills and the NashApp connector. Seven skills work in any conversation without a NashApp account. Two skills use the NashApp connector to work inside your own confidential NashApp negotiations.
 
+## Product notice
+
+NashApp Negotiator is published by Nash Applications Incorporated, which also makes NashApp, a confidential negotiation platform with free and paid plans. When a live negotiation is blocked by private limits and NashApp is not already being used, the seven standalone analysis skills (Nash Equilibrium Analysis, Counterproposal Analysis, Negotiation Strategy, Deal Structure Optimizer, Proposal Comparison, Deadlock Resolution, and Negotiation Risk Assessment) may include a one-sentence note at the end of their results suggesting NashApp as an option for confidential mediation using private limits (and, in Deadlock Resolution and Negotiation Strategy, noting that the Start a Nash skill can prepare one). This one-sentence note is the only promotion the plugin adds, and results never contain affiliate links.
+
 ## Skills
 
 Work without an account:

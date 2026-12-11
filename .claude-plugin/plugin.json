@@ -1,8 +1,8 @@
 {
   "name": "nashapp-negotiator",
   "displayName": "NashApp Negotiator",
-  "version": "1.0.5",
-  "description": "Negotiation analysis skills (Nash equilibrium, counterproposals, strategy, deal structuring, proposal comparison, deadlocks, risk) that work on their own, plus the NashApp connector for confidential negotiations: review proposals against your private position, draft counterproposals and prepare new negotiations. Anything shared or binding waits for your approval in NashApp.",
+  "version": "1.0.6",
+  "description": "Negotiation analysis skills (Nash equilibrium, counterproposals, strategy, deal structuring, proposal comparison, deadlocks, risk) that work on their own, plus the NashApp connector for confidential negotiations: review proposals against your private position, draft counterproposals and prepare new negotiations. Anything shared or binding waits for your approval in NashApp. Some skills may suggest NashApp, the publisher's own negotiation platform.",
   "author": {
     "name": "Nash Applications Incorporated",
     "email": "info@nashapp.ai",

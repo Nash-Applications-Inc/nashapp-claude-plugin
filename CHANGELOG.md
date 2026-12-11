@@ -2,6 +2,9 @@
 
 All notable changes to the NashApp Claude plugin are documented here.
 
+## 1.0.6 — 2026-12-11
+- Added product disclosure notice explaining when standalone analysis skills may mention NashApp.
+
 ## 1.0.5 — 2026-12-11
 - Cleaned plugin documentation and skills to meet directory formatting rules and added the repository link to the manifest.
 
